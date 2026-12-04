@@ -15,7 +15,7 @@ The assignment was set up thusly: tables for
 
 -   sales_rep and
 
--   sales needed to be connected and analyzed – and eventually turened into a PowerBI report.
+-   sales needed to be connected and analyzed – and eventually turned into a PowerBI report.
 
 The first content page of the report contains various simple ways to visualize sales.
 
