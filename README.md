@@ -1,5 +1,6 @@
 # sales_report
 This is a demo project I made with synthetic data.
+To view the main report file (.pbix), you need to have PowerBI Desktop installed.
 
 -   The assignment was set up thusly:
     tables for:
