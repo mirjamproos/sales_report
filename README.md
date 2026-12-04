@@ -2,8 +2,8 @@
 This is a demo project I made with synthetic data.
 To view the main report file (.pbix), you need to have PowerBI Desktop installed.
 
--   The assignment was set up thusly:
-    tables for:
+The assignment was set up thusly: tables for
+-   budget
 
 -   customer
 
@@ -13,7 +13,7 @@ To view the main report file (.pbix), you need to have PowerBI Desktop installed
 
 -   region
 
--   sales\_rep and
+-   sales_rep and
 
 -   sales needed to be connected and analyzed – and eventually turened into a PowerBI report.
 
